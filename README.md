@@ -19,7 +19,8 @@ College Compass helps high school students track and explore colleges by compari
 ### 1. Installation
 
 ```bash
-cd "College Application Agent"
+git clone https://github.com/shriyapaturu07/college-compass.git
+cd college-compass
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
