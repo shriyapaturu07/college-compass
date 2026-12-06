@@ -1,0 +1,111 @@
+name,location,acceptance_rate,avg_gpa,avg_sat,avg_act,tuition,tuition_in_state,tuition_out_of_state,enrollment,top_majors,application_deadline,early_deadline,college_type,us_news_rank,website
+Harvard University,"Cambridge, MA",0.032,4.18,1550,35,"$57,261",57261,57261,7153,"Economics|Computer Science|Government|Biology|Social Studies",2024-01-01,2023-11-01,private,3,https://www.harvard.edu
+Yale University,"New Haven, CT",0.045,4.14,1540,34,"$62,250",62250,62250,6536,"Economics|Political Science|History|Biology|Psychology",2024-01-02,2023-11-01,private,5,https://www.yale.edu
+Princeton University,"Princeton, NJ",0.040,3.95,1540,34,"$57,690",57690,57690,5428,"Computer Science|Economics|Public Policy|Engineering|Politics",2024-01-01,2023-11-01,private,1,https://www.princeton.edu
+Stanford University,"Stanford, CA",0.036,4.15,1545,35,"$56,169",56169,56169,7761,"Computer Science|Engineering|Biology|Economics|Human Biology",2024-01-02,2023-11-01,private,3,https://www.stanford.edu
+Massachusetts Institute of Technology,"Cambridge, MA",0.038,4.17,1545,35,"$57,986",57986,57986,4657,"Computer Science|Engineering|Mathematics|Physics|Biology",2024-01-01,2023-11-01,private,2,https://www.mit.edu
+California Institute of Technology,"Pasadena, CA",0.027,4.19,1560,36,"$58,680",58680,58680,987,"Physics|Engineering|Computer Science|Mathematics|Chemistry",2024-01-03,2023-11-01,private,6,https://www.caltech.edu
+University of Chicago,"Chicago, IL",0.052,4.15,1545,35,"$62,940",62940,62940,7556,"Economics|Mathematics|Biology|Political Science|Computer Science",2024-01-02,2023-11-01,private,6,https://www.uchicago.edu
+Duke University,"Durham, NC",0.06,4.13,1540,34,"$60,488",60488,60488,6717,"Computer Science|Public Policy|Economics|Biology|Engineering",2024-01-03,2023-11-01,private,7,https://www.duke.edu
+Columbia University,"New York, NY",0.035,4.14,1535,34,"$63,530",63530,63530,8148,"Economics|Computer Science|Political Science|History|Engineering",2024-01-01,2023-11-01,private,12,https://www.columbia.edu
+University of Pennsylvania,"Philadelphia, PA",0.06,4.10,1530,34,"$61,710",61710,61710,9872,"Finance|Economics|Biology|Engineering|Nursing",2024-01-05,2023-11-01,private,6,https://www.upenn.edu
+Northwestern University,"Evanston, IL",0.07,4.10,1530,34,"$62,391",62391,62391,8494,"Economics|Journalism|Engineering|Psychology|Computer Science",2024-01-03,2023-11-01,private,9,https://www.northwestern.edu
+Johns Hopkins University,"Baltimore, MD",0.07,4.07,1530,34,"$60,480",60480,60480,5603,"Public Health|Biology|Neuroscience|International Studies|Engineering",2024-01-02,2023-11-01,private,9,https://www.jhu.edu
+Dartmouth College,"Hanover, NH",0.06,4.12,1520,33,"$62,430",62430,62430,4556,"Economics|Government|Engineering|Computer Science|Biology",2024-01-02,2023-11-01,private,18,https://www.dartmouth.edu
+Cornell University,"Ithaca, NY",0.07,4.10,1530,34,"$63,200",63200,63200,15182,"Engineering|Computer Science|Biology|Hotel Administration|Economics",2024-01-02,2023-11-01,private,12,https://www.cornell.edu
+Brown University,"Providence, RI",0.05,4.08,1520,34,"$62,680",62680,62680,7160,"Computer Science|Economics|Biology|Engineering|International Relations",2024-01-03,2023-11-01,private,9,https://www.brown.edu
+Vanderbilt University,"Nashville, TN",0.06,3.95,1520,34,"$60,348",60348,60348,7057,"Economics|Medicine|Engineering|Computer Science|Political Science",2024-01-01,2023-11-01,private,18,https://www.vanderbilt.edu
+Rice University,"Houston, TX",0.08,4.00,1530,35,"$54,960",54960,54960,4247,"Engineering|Computer Science|Biology|Economics|Architecture",2024-01-04,2023-11-01,private,17,https://www.rice.edu
+University of Notre Dame,"Notre Dame, IN",0.13,4.06,1500,34,"$60,301",60301,60301,8973,"Finance|Political Science|Economics|Computer Science|Biology",2024-01-01,2023-11-01,private,18,https://www.nd.edu
+Washington University in St. Louis,"St. Louis, MO",0.11,4.05,1540,34,"$59,420",59420,59420,8003,"Business|Engineering|Biology|Computer Science|Economics",2024-01-03,2023-11-01,private,24,https://www.wustl.edu
+Georgetown University,"Washington, DC",0.12,4.00,1480,33,"$62,052",62052,62052,7598,"International Affairs|Government|Business|Biology|Economics",2024-01-10,2023-11-01,private,22,https://www.georgetown.edu
+Emory University,"Atlanta, GA",0.11,3.90,1490,33,"$57,948",57948,57948,7086,"Business|Biology|Economics|Psychology|Nursing",2024-01-01,2023-11-01,private,24,https://www.emory.edu
+Carnegie Mellon University,"Pittsburgh, PA",0.11,4.05,1530,34,"$60,814",60814,60814,7365,"Computer Science|Engineering|Business|Design|Drama",2024-01-03,2023-11-01,private,24,https://www.cmu.edu
+University of Virginia,"Charlottesville, VA",0.19,4.32,1480,33,"$19,698",19698,53666,17011,"Economics|Biology|Computer Science|Commerce|Engineering",2024-01-05,2023-11-01,public,24,https://www.virginia.edu
+University of California Los Angeles,"Los Angeles, CA",0.085,4.19,1490,33,"$13,804",13804,44830,32423,"Biology|Business Economics|Political Science|Psychology|Economics",2024-11-30,,public,15,https://www.ucla.edu
+University of California Berkeley,"Berkeley, CA",0.11,4.22,1500,33,"$14,312",14312,44886,31814,"Computer Science|Economics|Business|Biology|Political Science",2024-11-30,,public,15,https://www.berkeley.edu
+University of Michigan,"Ann Arbor, MI",0.18,3.95,1480,33,"$16,736",16736,55334,32282,"Business|Computer Science|Economics|Psychology|Engineering",2024-02-01,2023-11-01,public,21,https://www.umich.edu
+University of Southern California,"Los Angeles, CA",0.12,3.90,1500,33,"$63,468",63468,63468,20790,"Business|Film|Engineering|Biology|Computer Science",2024-01-15,2023-11-01,private,28,https://www.usc.edu
+New York University,"New York, NY",0.12,3.80,1520,33,"$58,168",58168,58168,28772,"Business|Liberal Studies|Film|Economics|Computer Science",2024-01-05,2023-11-01,private,35,https://www.nyu.edu
+Boston University,"Boston, MA",0.14,3.90,1480,33,"$62,360",62360,62360,18515,"Business|Communication|Engineering|Biology|Computer Science",2024-01-04,2023-11-01,private,43,https://www.bu.edu
+Boston College,"Chestnut Hill, MA",0.16,4.05,1470,33,"$62,950",62950,62950,9484,"Finance|Economics|Biology|Computer Science|Psychology",2024-01-02,2023-11-01,private,36,https://www.bc.edu
+Tufts University,"Medford, MA",0.10,4.00,1500,33,"$63,000",63000,63000,6676,"International Relations|Biology|Computer Science|Economics|Engineering",2024-01-03,2023-11-01,private,40,https://www.tufts.edu
+University of Rochester,"Rochester, NY",0.39,3.85,1450,32,"$60,550",60550,60550,6546,"Engineering|Biology|Economics|Political Science|Computer Science",2024-01-05,2023-11-01,private,47,https://www.rochester.edu
+Northeastern University,"Boston, MA",0.07,4.00,1510,34,"$59,100",59100,59100,16177,"Business|Engineering|Computer Science|Health Sciences|Biology",2024-01-01,2023-11-01,private,53,https://www.northeastern.edu
+University of California San Diego,"La Jolla, CA",0.24,4.08,1410,32,"$14,312",14312,44408,33096,"Biology|Computer Science|Economics|Cognitive Science|Data Science",2024-11-30,,public,28,https://www.ucsd.edu
+University of California Santa Barbara,"Santa Barbara, CA",0.26,4.07,1385,31,"$14,391",14391,44145,23196,"Economics|Biology|Communication|Sociology|Psychology",2024-11-30,,public,32,https://www.ucsb.edu
+University of California Irvine,"Irvine, CA",0.21,4.00,1365,30,"$13,752",13752,43530,29449,"Biology|Computer Science|Business|Social Ecology|Psychology",2024-11-30,,public,33,https://www.uci.edu
+University of California Davis,"Davis, CA",0.37,4.03,1330,29,"$14,495",14495,44249,31162,"Biology|Psychology|Economics|Computer Science|Managerial Economics",2024-11-30,,public,28,https://www.ucdavis.edu
+University of California Santa Cruz,"Santa Cruz, CA",0.47,3.90,1280,28,"$14,051",14051,43809,17517,"Computer Science|Biology|Psychology|Literature|Film",2024-11-30,,public,82,https://www.ucsc.edu
+University of California Riverside,"Riverside, CA",0.66,3.70,1220,26,"$13,827",13827,43605,22055,"Business|Biology|Psychology|Engineering|Sociology",2024-11-30,,public,76,https://www.ucr.edu
+University of California Merced,"Merced, CA",0.89,3.50,1160,23,"$13,542",13542,43320,9034,"Biology|Psychology|Engineering|Computer Science|Management",2024-11-30,,public,97,https://www.ucmerced.edu
+University of North Carolina Chapel Hill,"Chapel Hill, NC",0.17,4.40,1450,32,"$8,998",8998,36776,19897,"Biology|Business|Computer Science|Psychology|Political Science",2024-01-15,2023-10-15,public,22,https://www.unc.edu
+University of Texas at Austin,"Austin, TX",0.31,3.85,1380,30,"$11,448",11448,40996,40916,"Business|Engineering|Computer Science|Biology|Communications",2024-02-01,2023-11-01,public,32,https://www.utexas.edu
+Georgia Institute of Technology,"Atlanta, GA",0.17,4.07,1480,33,"$12,682",12682,33794,18308,"Computer Science|Engineering|Business|Industrial Design|Biology",2024-01-04,2023-11-01,public,33,https://www.gatech.edu
+University of Wisconsin Madison,"Madison, WI",0.49,3.90,1420,30,"$10,796",10796,39427,35474,"Biology|Economics|Computer Science|Psychology|Engineering",2024-02-01,2023-11-01,public,35,https://www.wisc.edu
+University of Illinois Urbana-Champaign,"Champaign, IL",0.45,3.80,1420,31,"$15,094",15094,33678,33683,"Engineering|Computer Science|Business|Biology|Psychology",2024-01-05,2023-11-01,public,35,https://www.illinois.edu
+University of Florida,"Gainesville, FL",0.23,4.20,1420,31,"$6,381",6381,28659,35491,"Biology|Psychology|Engineering|Business|Computer Science",2024-01-15,,public,28,https://www.ufl.edu
+University of Washington,"Seattle, WA",0.48,3.85,1420,31,"$12,076",12076,39906,36872,"Computer Science|Biology|Business|Psychology|Engineering",2024-01-15,,public,40,https://www.washington.edu
+University of Maryland,"College Park, MD",0.44,4.10,1430,32,"$11,505",11505,38636,30875,"Computer Science|Biology|Engineering|Business|Economics",2024-01-20,2023-11-01,public,46,https://www.umd.edu
+Ohio State University,"Columbus, OH",0.53,3.80,1350,29,"$11,936",11936,35019,46984,"Business|Engineering|Biology|Psychology|Communication",2024-02-01,2023-11-01,public,43,https://www.osu.edu
+Penn State University,"University Park, PA",0.54,3.70,1310,28,"$18,898",18898,38126,40108,"Engineering|Business|Biology|Communications|Psychology",2024-02-01,,public,60,https://www.psu.edu
+Purdue University,"West Lafayette, IN",0.53,3.75,1360,30,"$9,992",9992,28794,37101,"Engineering|Computer Science|Business|Biology|Agriculture",2024-01-15,,public,43,https://www.purdue.edu
+Texas A&M University,"College Station, TX",0.63,3.70,1280,28,"$12,413",12413,39394,54902,"Engineering|Business|Agriculture|Biology|Computer Science",2024-02-01,,public,47,https://www.tamu.edu
+Virginia Tech,"Blacksburg, VA",0.57,4.00,1330,29,"$14,096",14096,34130,30434,"Engineering|Business|Computer Science|Biology|Agriculture",2024-01-15,2023-11-01,public,62,https://www.vt.edu
+Indiana University Bloomington,"Bloomington, IN",0.80,3.65,1250,27,"$11,226",11226,39184,33429,"Business|Biology|Computer Science|Psychology|Communications",2024-02-01,,public,72,https://www.indiana.edu
+University of Minnesota Twin Cities,"Minneapolis, MN",0.75,3.75,1380,29,"$15,027",15027,35166,34703,"Psychology|Biology|Engineering|Business|Computer Science",2024-01-15,,public,53,https://www.umn.edu
+Michigan State University,"East Lansing, MI",0.83,3.60,1210,26,"$14,460",14460,42720,39201,"Business|Engineering|Biology|Communications|Psychology",2024-02-01,,public,77,https://www.msu.edu
+University of Pittsburgh,"Pittsburgh, PA",0.57,4.00,1400,31,"$19,718",19718,35616,24099,"Engineering|Biology|Business|Psychology|Nursing",2024-02-01,2023-11-01,public,67,https://www.pitt.edu
+University of Colorado Boulder,"Boulder, CO",0.80,3.60,1280,28,"$12,534",12534,40488,30438,"Psychology|Biology|Business|Engineering|Communications",2024-01-15,,public,89,https://www.colorado.edu
+Arizona State University,"Tempe, AZ",0.88,3.55,1260,25,"$11,338",11338,29428,65174,"Business|Engineering|Psychology|Biology|Communications",2024-02-01,,public,105,https://www.asu.edu
+University of Arizona,"Tucson, AZ",0.87,3.45,1240,25,"$12,716",12716,37258,40020,"Business|Biology|Psychology|Engineering|Computer Science",2024-05-01,,public,115,https://www.arizona.edu
+Rutgers University,"New Brunswick, NJ",0.66,3.70,1340,29,"$15,407",15407,33005,36168,"Biology|Business|Engineering|Psychology|Computer Science",2024-02-01,,public,40,https://www.rutgers.edu
+University of Iowa,"Iowa City, IA",0.84,3.65,1260,26,"$9,830",9830,31962,21847,"Business|Biology|Psychology|Engineering|Communications",2024-05-01,,public,83,https://www.uiowa.edu
+University of Oregon,"Eugene, OR",0.82,3.55,1230,26,"$13,251",13251,37833,18750,"Business|Journalism|Biology|Psychology|Computer Science",2024-02-01,,public,89,https://www.uoregon.edu
+University of Connecticut,"Storrs, CT",0.56,3.75,1340,30,"$15,698",15698,40698,19256,"Business|Biology|Engineering|Psychology|Computer Science",2024-01-15,,public,58,https://www.uconn.edu
+University of Massachusetts Amherst,"Amherst, MA",0.64,3.90,1360,30,"$16,439",16439,37405,24391,"Computer Science|Biology|Engineering|Business|Psychology",2024-01-15,,public,67,https://www.umass.edu
+University of Delaware,"Newark, DE",0.65,3.75,1280,28,"$14,280",14280,37430,18946,"Business|Biology|Engineering|Psychology|Nursing",2024-01-15,,public,76,https://www.udel.edu
+Clemson University,"Clemson, SC",0.51,4.10,1340,30,"$15,558",15558,39498,22875,"Engineering|Business|Biology|Psychology|Computer Science",2024-01-15,,public,67,https://www.clemson.edu
+University of South Carolina,"Columbia, SC",0.68,4.00,1280,28,"$12,688",12688,33928,27490,"Business|Biology|Engineering|Psychology|Communications",2024-02-01,,public,117,https://www.sc.edu
+Florida State University,"Tallahassee, FL",0.25,4.10,1360,30,"$6,517",6517,21683,33270,"Business|Biology|Psychology|Engineering|Computer Science",2024-03-01,,public,53,https://www.fsu.edu
+University of Miami,"Coral Gables, FL",0.19,4.00,1420,32,"$56,598",56598,56598,11996,"Business|Biology|Engineering|Marine Science|Psychology",2024-01-01,2023-11-01,private,67,https://www.miami.edu
+Wake Forest University,"Winston-Salem, NC",0.21,3.90,1450,32,"$61,788",61788,61788,5471,"Business|Biology|Economics|Psychology|Political Science",2024-01-01,2023-11-01,private,47,https://www.wfu.edu
+Tulane University,"New Orleans, LA",0.11,3.80,1480,33,"$60,814",60814,60814,7962,"Business|Biology|Public Health|Psychology|Political Science",2024-01-15,2023-11-01,private,73,https://www.tulane.edu
+Santa Clara University,"Santa Clara, CA",0.49,3.85,1400,31,"$58,236",58236,58236,5977,"Finance|Computer Science|Engineering|Biology|Psychology",2024-01-07,2023-11-01,private,60,https://www.scu.edu
+Villanova University,"Villanova, PA",0.23,4.05,1450,33,"$59,730",59730,59730,7018,"Finance|Business|Biology|Engineering|Nursing",2024-01-15,2023-11-01,private,51,https://www.villanova.edu
+Case Western Reserve University,"Cleveland, OH",0.27,3.95,1480,33,"$58,270",58270,58270,5361,"Engineering|Biology|Business|Computer Science|Nursing",2024-01-15,2023-11-01,private,44,https://www.case.edu
+Lehigh University,"Bethlehem, PA",0.32,3.85,1420,32,"$60,120",60120,60120,5624,"Engineering|Business|Biology|Computer Science|Economics",2024-01-01,2023-11-01,private,51,https://www.lehigh.edu
+Rensselaer Polytechnic Institute,"Troy, NY",0.57,3.90,1450,32,"$60,066",60066,60066,6172,"Engineering|Computer Science|Business|Biology|Architecture",2024-01-15,2023-11-01,private,51,https://www.rpi.edu
+Stevens Institute of Technology,"Hoboken, NJ",0.45,3.85,1450,32,"$58,838",58838,58838,4082,"Engineering|Computer Science|Business|Cybersecurity|Physics",2024-01-15,2023-11-01,private,76,https://www.stevens.edu
+Worcester Polytechnic Institute,"Worcester, MA",0.52,3.95,1420,32,"$56,812",56812,56812,4747,"Engineering|Computer Science|Data Science|Biology|Robotics",2024-01-15,2023-11-01,private,67,https://www.wpi.edu
+Fordham University,"Bronx, NY",0.46,3.70,1350,30,"$58,082",58082,58082,9904,"Business|Communications|Biology|Psychology|Political Science",2024-01-01,2023-11-01,private,89,https://www.fordham.edu
+Loyola Marymount University,"Los Angeles, CA",0.42,3.85,1340,29,"$55,624",55624,55624,7019,"Business|Film|Communications|Psychology|Biology",2024-01-15,2023-11-01,private,76,https://www.lmu.edu
+Pepperdine University,"Malibu, CA",0.49,3.75,1350,30,"$62,192",62192,62192,3627,"Business|Communications|Psychology|Sports Medicine|Biology",2024-01-15,2023-11-01,private,76,https://www.pepperdine.edu
+Syracuse University,"Syracuse, NY",0.54,3.70,1330,29,"$58,440",58440,58440,14778,"Communications|Business|Engineering|Architecture|Psychology",2024-01-01,2023-11-01,private,62,https://www.syracuse.edu
+George Washington University,"Washington, DC",0.41,3.80,1420,31,"$62,035",62035,62035,12546,"International Affairs|Political Science|Business|Psychology|Biology",2024-01-05,2023-11-01,private,67,https://www.gwu.edu
+American University,"Washington, DC",0.41,3.75,1350,30,"$54,894",54894,54894,8523,"International Studies|Political Science|Business|Communications|Psychology",2024-01-15,2023-11-01,private,72,https://www.american.edu
+Brandeis University,"Waltham, MA",0.34,3.95,1450,32,"$62,122",62122,62122,3688,"Economics|Biology|Computer Science|Psychology|Business",2024-01-03,2023-11-01,private,44,https://www.brandeis.edu
+University of San Diego,"San Diego, CA",0.53,3.90,1320,29,"$54,790",54790,54790,6021,"Business|Biology|Psychology|Engineering|Communications",2024-01-15,2023-11-01,private,83,https://www.sandiego.edu
+Gonzaga University,"Spokane, WA",0.65,3.80,1290,28,"$52,525",52525,52525,5214,"Business|Biology|Psychology|Engineering|Nursing",2024-02-01,2023-11-15,private,83,https://www.gonzaga.edu
+Marquette University,"Milwaukee, WI",0.83,3.75,1280,28,"$48,160",48160,48160,7640,"Business|Nursing|Engineering|Biology|Communications",2024-02-01,2023-12-01,private,83,https://www.marquette.edu
+University of Denver,"Denver, CO",0.59,3.75,1320,29,"$57,231",57231,57231,6034,"Business|International Studies|Psychology|Biology|Communications",2024-01-15,2023-11-01,private,89,https://www.du.edu
+Santa Clara University,"Santa Clara, CA",0.49,3.85,1400,31,"$58,236",58236,58236,5977,"Finance|Computer Science|Engineering|Biology|Psychology",2024-01-07,2023-11-01,private,60,https://www.scu.edu
+Williams College,"Williamstown, MA",0.09,4.10,1520,34,"$62,340",62340,62340,2193,"Economics|Political Science|Psychology|Biology|Mathematics",2024-01-08,2023-11-15,private,1,https://www.williams.edu
+Amherst College,"Amherst, MA",0.07,4.05,1520,34,"$62,620",62620,62620,1971,"Economics|Psychology|Political Science|English|Mathematics",2024-01-03,2023-11-01,private,2,https://www.amherst.edu
+Swarthmore College,"Swarthmore, PA",0.07,4.00,1510,34,"$60,934",60934,60934,1647,"Biology|Economics|Political Science|Engineering|Computer Science",2024-01-04,2023-11-15,private,4,https://www.swarthmore.edu
+Pomona College,"Claremont, CA",0.07,4.05,1520,34,"$58,918",58918,58918,1791,"Economics|Mathematics|Computer Science|Biology|Politics",2024-01-08,2023-11-15,private,4,https://www.pomona.edu
+Wellesley College,"Wellesley, MA",0.13,4.00,1480,33,"$62,540",62540,62540,2476,"Economics|Computer Science|Biology|Psychology|Political Science",2024-01-08,2023-11-01,private,4,https://www.wellesley.edu
+Bowdoin College,"Brunswick, ME",0.09,4.10,1500,33,"$62,448",62448,62448,1975,"Economics|Government|Biology|Mathematics|English",2024-01-05,2023-11-15,private,7,https://www.bowdoin.edu
+Middlebury College,"Middlebury, VT",0.13,3.95,1480,33,"$62,480",62480,62480,2785,"Economics|International Studies|Environmental Studies|Psychology|Political Science",2024-01-08,2023-11-15,private,9,https://www.middlebury.edu
+Carleton College,"Northfield, MN",0.16,4.00,1490,33,"$62,556",62556,62556,2097,"Economics|Computer Science|Biology|Political Science|Mathematics",2024-01-15,2023-11-15,private,7,https://www.carleton.edu
+Claremont McKenna College,"Claremont, CA",0.10,4.05,1510,33,"$62,500",62500,62500,1434,"Economics|Government|International Relations|Psychology|Philosophy",2024-01-05,2023-11-01,private,11,https://www.cmc.edu
+Davidson College,"Davidson, NC",0.17,4.00,1450,32,"$58,595",58595,58595,2034,"Economics|Political Science|Biology|English|Psychology",2024-01-05,2023-11-15,private,11,https://www.davidson.edu
+Harvey Mudd College,"Claremont, CA",0.13,4.15,1530,35,"$62,817",62817,62817,936,"Engineering|Computer Science|Physics|Mathematics|Biology",2024-01-05,2023-11-15,private,11,https://www.hmc.edu
+Colby College,"Waterville, ME",0.07,4.00,1480,33,"$62,690",62690,62690,2250,"Economics|Biology|Government|Environmental Studies|Computer Science",2024-01-01,2023-11-15,private,20,https://www.colby.edu
+Hamilton College,"Clinton, NY",0.12,4.00,1490,33,"$62,570",62570,62570,2058,"Economics|Government|Mathematics|Psychology|Computer Science",2024-01-04,2023-11-15,private,14,https://www.hamilton.edu
+Haverford College,"Haverford, PA",0.14,4.00,1490,33,"$62,850",62850,62850,1421,"Biology|Economics|Political Science|Psychology|English",2024-01-15,2023-11-15,private,14,https://www.haverford.edu
+Vassar College,"Poughkeepsie, NY",0.19,3.95,1470,33,"$64,180",64180,64180,2456,"Economics|Psychology|Political Science|English|Biology",2024-01-01,2023-11-15,private,14,https://www.vassar.edu
+Grinnell College,"Grinnell, IA",0.09,4.00,1480,32,"$62,792",62792,62792,1733,"Economics|Biology|Computer Science|Political Science|Psychology",2024-01-15,2023-11-15,private,14,https://www.grinnell.edu
+Colgate University,"Hamilton, NY",0.13,3.95,1460,33,"$64,220",64220,64220,3215,"Economics|Political Science|Biology|Psychology|Neuroscience",2024-01-15,2023-11-15,private,20,https://www.colgate.edu
+
+

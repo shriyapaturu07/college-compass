@@ -1,0 +1,389 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: College Compass - AWS Infrastructure for Web Scraping & RAG Pipeline
+
+Parameters:
+  Environment:
+    Type: String
+    Default: dev
+    AllowedValues: [dev, staging, prod]
+  
+  SerpApiKey:
+    Type: String
+    NoEcho: true
+    Description: SerpAPI key for URL discovery
+    Default: ''
+
+Resources:
+  # =============================================================================
+  # S3 Bucket for Content Storage
+  # =============================================================================
+  ContentBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub college-compass-content-${Environment}-${AWS::AccountId}
+      VersioningConfiguration:
+        Status: Enabled
+      LifecycleConfiguration:
+        Rules:
+          - Id: CleanupOldVersions
+            Status: Enabled
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 30
+          - Id: TransitionToIA
+            Status: Enabled
+            Transitions:
+              - StorageClass: STANDARD_IA
+                TransitionInDays: 90
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  # =============================================================================
+  # DynamoDB Tables
+  # =============================================================================
+  UrlTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub college-compass-urls-${Environment}
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: url_hash
+          AttributeType: S
+        - AttributeName: college_name
+          AttributeType: S
+        - AttributeName: status
+          AttributeType: S
+      KeySchema:
+        - AttributeName: url_hash
+          KeyType: HASH
+      GlobalSecondaryIndexes:
+        - IndexName: college-status-index
+          KeySchema:
+            - AttributeName: college_name
+              KeyType: HASH
+            - AttributeName: status
+              KeyType: RANGE
+          Projection:
+            ProjectionType: ALL
+
+  DomainRateLimitTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub college-compass-domains-${Environment}
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: domain
+          AttributeType: S
+      KeySchema:
+        - AttributeName: domain
+          KeyType: HASH
+      TimeToLiveSpecification:
+        AttributeName: ttl
+        Enabled: true
+
+  # =============================================================================
+  # SQS Queues
+  # =============================================================================
+  CrawlQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub college-compass-crawl-${Environment}
+      VisibilityTimeout: 300
+      MessageRetentionPeriod: 1209600  # 14 days
+      RedrivePolicy:
+        deadLetterTargetArn: !GetAtt CrawlDeadLetterQueue.Arn
+        maxReceiveCount: 3
+
+  CrawlDeadLetterQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub college-compass-crawl-dlq-${Environment}
+      MessageRetentionPeriod: 1209600
+
+  EmbedQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub college-compass-embed-${Environment}
+      VisibilityTimeout: 600
+      MessageRetentionPeriod: 1209600
+      RedrivePolicy:
+        deadLetterTargetArn: !GetAtt EmbedDeadLetterQueue.Arn
+        maxReceiveCount: 3
+
+  EmbedDeadLetterQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub college-compass-embed-dlq-${Environment}
+      MessageRetentionPeriod: 1209600
+
+  # =============================================================================
+  # IAM Roles
+  # =============================================================================
+  LambdaExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub college-compass-lambda-${Environment}
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: CollegeCompassLambdaPolicy
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:PutObject
+                  - s3:DeleteObject
+                  - s3:ListBucket
+                Resource:
+                  - !GetAtt ContentBucket.Arn
+                  - !Sub ${ContentBucket.Arn}/*
+              - Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:PutItem
+                  - dynamodb:UpdateItem
+                  - dynamodb:Query
+                  - dynamodb:Scan
+                Resource:
+                  - !GetAtt UrlTable.Arn
+                  - !Sub ${UrlTable.Arn}/index/*
+                  - !GetAtt DomainRateLimitTable.Arn
+              - Effect: Allow
+                Action:
+                  - sqs:SendMessage
+                  - sqs:ReceiveMessage
+                  - sqs:DeleteMessage
+                  - sqs:GetQueueAttributes
+                Resource:
+                  - !GetAtt CrawlQueue.Arn
+                  - !GetAtt EmbedQueue.Arn
+              - Effect: Allow
+                Action:
+                  - bedrock:InvokeModel
+                Resource: '*'
+              - Effect: Allow
+                Action:
+                  - aoss:APIAccessAll
+                Resource: '*'
+
+  # =============================================================================
+  # Lambda Functions
+  # =============================================================================
+  UrlDiscoveryFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub college-compass-url-discovery-${Environment}
+      Runtime: python3.11
+      Handler: handler.handler
+      Role: !GetAtt LambdaExecutionRole.Arn
+      Timeout: 300
+      MemorySize: 512
+      Environment:
+        Variables:
+          CRAWL_QUEUE_URL: !Ref CrawlQueue
+          URL_TABLE_NAME: !Ref UrlTable
+          SERPAPI_KEY: !Ref SerpApiKey
+      Code:
+        ZipFile: |
+          # Placeholder - deploy actual code via CI/CD
+          def handler(event, context):
+              return {'statusCode': 200, 'body': 'Deploy actual code'}
+
+  ScraperFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub college-compass-scraper-${Environment}
+      Runtime: python3.11
+      Handler: handler.handler
+      Role: !GetAtt LambdaExecutionRole.Arn
+      Timeout: 300
+      MemorySize: 1024
+      Environment:
+        Variables:
+          CONTENT_BUCKET: !Ref ContentBucket
+          URL_TABLE_NAME: !Ref UrlTable
+          DOMAIN_TABLE_NAME: !Ref DomainRateLimitTable
+          EMBED_QUEUE_URL: !Ref EmbedQueue
+          CRAWL_QUEUE_URL: !Ref CrawlQueue
+      Code:
+        ZipFile: |
+          def handler(event, context):
+              return {'statusCode': 200, 'body': 'Deploy actual code'}
+
+  ScraperEventSourceMapping:
+    Type: AWS::Lambda::EventSourceMapping
+    Properties:
+      EventSourceArn: !GetAtt CrawlQueue.Arn
+      FunctionName: !Ref ScraperFunction
+      BatchSize: 5
+      MaximumBatchingWindowInSeconds: 10
+
+  EmbedderFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub college-compass-embedder-${Environment}
+      Runtime: python3.11
+      Handler: handler.handler
+      Role: !GetAtt LambdaExecutionRole.Arn
+      Timeout: 600
+      MemorySize: 2048
+      Environment:
+        Variables:
+          CONTENT_BUCKET: !Ref ContentBucket
+          URL_TABLE_NAME: !Ref UrlTable
+          OPENSEARCH_ENDPOINT: ''  # Set after creating OpenSearch collection
+          OPENSEARCH_INDEX: college-insights
+      Code:
+        ZipFile: |
+          def handler(event, context):
+              return {'statusCode': 200, 'body': 'Deploy actual code'}
+
+  EmbedderEventSourceMapping:
+    Type: AWS::Lambda::EventSourceMapping
+    Properties:
+      EventSourceArn: !GetAtt EmbedQueue.Arn
+      FunctionName: !Ref EmbedderFunction
+      BatchSize: 10
+      MaximumBatchingWindowInSeconds: 30
+
+  QueryFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub college-compass-query-${Environment}
+      Runtime: python3.11
+      Handler: handler.handler
+      Role: !GetAtt LambdaExecutionRole.Arn
+      Timeout: 30
+      MemorySize: 1024
+      Environment:
+        Variables:
+          CONTENT_BUCKET: !Ref ContentBucket
+          OPENSEARCH_ENDPOINT: ''  # Set after creating OpenSearch collection
+          OPENSEARCH_INDEX: college-insights
+      Code:
+        ZipFile: |
+          def handler(event, context):
+              return {'statusCode': 200, 'body': 'Deploy actual code'}
+
+  # =============================================================================
+  # API Gateway
+  # =============================================================================
+  ApiGateway:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: !Sub college-compass-api-${Environment}
+      ProtocolType: HTTP
+      CorsConfiguration:
+        AllowOrigins:
+          - '*'
+        AllowMethods:
+          - GET
+          - POST
+          - OPTIONS
+        AllowHeaders:
+          - Content-Type
+          - Authorization
+
+  ApiStage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref ApiGateway
+      StageName: !Ref Environment
+      AutoDeploy: true
+
+  QueryIntegration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref ApiGateway
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !GetAtt QueryFunction.Arn
+      PayloadFormatVersion: '2.0'
+
+  QueryRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref ApiGateway
+      RouteKey: POST /query
+      Target: !Sub integrations/${QueryIntegration}
+
+  QueryPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref QueryFunction
+      Action: lambda:InvokeFunction
+      Principal: apigateway.amazonaws.com
+      SourceArn: !Sub arn:aws:execute-api:${AWS::Region}:${AWS::AccountId}:${ApiGateway}/*
+
+  # =============================================================================
+  # EventBridge (Scheduled Jobs)
+  # =============================================================================
+  DailyDiscoveryRule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: !Sub college-compass-daily-discovery-${Environment}
+      Description: Trigger URL discovery daily
+      ScheduleExpression: cron(0 6 * * ? *)  # 6 AM UTC daily
+      State: ENABLED
+      Targets:
+        - Id: UrlDiscoveryTarget
+          Arn: !GetAtt UrlDiscoveryFunction.Arn
+
+  DailyDiscoveryPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref UrlDiscoveryFunction
+      Action: lambda:InvokeFunction
+      Principal: events.amazonaws.com
+      SourceArn: !GetAtt DailyDiscoveryRule.Arn
+
+  WeeklyRefreshRule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: !Sub college-compass-weekly-refresh-${Environment}
+      Description: Refresh all college data weekly
+      ScheduleExpression: cron(0 3 ? * SUN *)  # 3 AM UTC every Sunday
+      State: ENABLED
+      Targets:
+        - Id: RefreshTarget
+          Arn: !GetAtt UrlDiscoveryFunction.Arn
+          Input: '{"refresh": true}'
+
+  WeeklyRefreshPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref UrlDiscoveryFunction
+      Action: lambda:InvokeFunction
+      Principal: events.amazonaws.com
+      SourceArn: !GetAtt WeeklyRefreshRule.Arn
+
+Outputs:
+  ApiEndpoint:
+    Description: API Gateway endpoint URL
+    Value: !Sub https://${ApiGateway}.execute-api.${AWS::Region}.amazonaws.com/${Environment}
+  
+  ContentBucketName:
+    Description: S3 bucket for content storage
+    Value: !Ref ContentBucket
+  
+  CrawlQueueUrl:
+    Description: SQS queue URL for crawl jobs
+    Value: !Ref CrawlQueue
+  
+  EmbedQueueUrl:
+    Description: SQS queue URL for embedding jobs
+    Value: !Ref EmbedQueue
+  
+  UrlTableName:
+    Description: DynamoDB table for URL metadata
+    Value: !Ref UrlTable

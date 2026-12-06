@@ -1,0 +1,21 @@
+name,location,acceptance_rate,avg_gpa,avg_sat,avg_act,tuition,tuition_in_state,tuition_out_of_state,enrollment,top_majors,application_deadline,early_deadline,college_type,us_news_rank,website
+Massachusetts Institute of Technology,"Cambridge, MA",0.04,4.17,1540,35,"$57,986",57986,57986,4530,"Computer Science|Engineering|Mathematics|Physics|Economics",2024-01-01,2023-11-01,private,2,https://www.mit.edu
+Stanford University,"Stanford, CA",0.04,3.96,1530,34,"$56,169",56169,56169,7645,"Computer Science|Engineering|Biology|Economics|Psychology",2024-01-02,2023-11-01,private,3,https://www.stanford.edu
+Harvard University,"Cambridge, MA",0.03,4.18,1530,34,"$57,261",57261,57261,7153,"Economics|Computer Science|Government|Social Sciences|Biology",2024-01-01,2023-11-01,private,1,https://www.harvard.edu
+California Institute of Technology,"Pasadena, CA",0.03,4.19,1560,36,"$58,680",58680,58680,987,"Physics|Computer Science|Engineering|Mathematics|Biology",2024-01-03,2023-11-01,private,7,https://www.caltech.edu
+Princeton University,"Princeton, NJ",0.04,3.95,1530,34,"$57,410",57410,57410,5428,"Computer Science|Economics|Public Policy|Engineering|History",2024-01-01,2023-11-01,private,1,https://www.princeton.edu
+Yale University,"New Haven, CT",0.05,4.14,1530,34,"$59,950",59950,59950,6092,"Economics|Political Science|History|Computer Science|Biology",2024-01-02,2023-11-01,private,5,https://www.yale.edu
+Columbia University,"New York, NY",0.04,4.14,1530,34,"$63,530",63530,63530,8148,"Computer Science|Economics|Political Science|Psychology|History",2024-01-01,2023-11-01,private,12,https://www.columbia.edu
+University of Pennsylvania,"Philadelphia, PA",0.06,4.1,1530,34,"$60,042",60042,60042,10412,"Finance|Nursing|Economics|Biology|Engineering",2024-01-05,2023-11-01,private,6,https://www.upenn.edu
+Duke University,"Durham, NC",0.06,4.13,1530,34,"$60,244",60244,60244,6649,"Computer Science|Economics|Public Policy|Biology|Psychology",2024-01-03,2023-11-01,private,10,https://www.duke.edu
+Northwestern University,"Evanston, IL",0.07,4.1,1520,34,"$60,768",60768,60768,8494,"Economics|Journalism|Engineering|Psychology|Biology",2024-01-03,2023-11-01,private,9,https://www.northwestern.edu
+University of California Los Angeles,"Los Angeles, CA",0.09,4.0,1400,31,"$13,804",13804,44830,31636,"Biology|Business Economics|Psychology|Political Science|Economics",2023-11-30,,public,15,https://www.ucla.edu
+University of California Berkeley,"Berkeley, CA",0.11,4.0,1440,33,"$14,312",14312,44066,31814,"Computer Science|Economics|Political Science|Data Science|Biology",2023-11-30,,public,15,https://www.berkeley.edu
+University of Michigan,"Ann Arbor, MI",0.18,3.9,1450,33,"$16,736",16736,55334,47907,"Business|Engineering|Computer Science|Psychology|Economics",2024-02-01,2023-11-01,public,21,https://umich.edu
+Carnegie Mellon University,"Pittsburgh, PA",0.11,3.9,1530,34,"$59,864",59864,59864,7073,"Computer Science|Engineering|Business|Drama|Design",2024-01-03,2023-11-01,private,24,https://www.cmu.edu
+Georgia Institute of Technology,"Atlanta, GA",0.17,4.07,1470,33,"$12,682",12682,33794,18459,"Computer Science|Engineering|Business|Biology|Industrial Engineering",2024-01-04,2023-11-01,public,33,https://www.gatech.edu
+
+
+
+
+

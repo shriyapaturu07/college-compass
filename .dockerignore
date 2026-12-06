@@ -1,0 +1,52 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files (will be set in Azure)
+.env
+.env.local
+.env.*.local
+
+# Database (will use Azure storage)
+*.db
+*.sqlite3
+data/*.db
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+
+# Test
+.pytest_cache/
+.coverage
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+

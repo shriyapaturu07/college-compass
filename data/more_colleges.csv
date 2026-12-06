@@ -1,0 +1,36 @@
+name,location,acceptance_rate,avg_gpa,avg_sat,avg_act,tuition,tuition_in_state,tuition_out_of_state,enrollment,top_majors,application_deadline,early_deadline,college_type,us_news_rank,website
+University of California San Diego,"La Jolla, CA",0.24,4.08,1410,32,"$14,312",14312,44408,33096,"Biology|Computer Science|Economics|Cognitive Science|Data Science",2023-11-30,,public,28,https://www.ucsd.edu
+University of California Santa Barbara,"Santa Barbara, CA",0.26,4.07,1385,31,"$14,391",14391,44145,23196,"Economics|Biology|Communication|Sociology|Psychology",2023-11-30,,public,32,https://www.ucsb.edu
+University of California Irvine,"Irvine, CA",0.21,4.0,1365,30,"$13,752",13752,43530,29449,"Biology|Computer Science|Business|Social Ecology|Psychology",2023-11-30,,public,33,https://www.uci.edu
+University of California Davis,"Davis, CA",0.37,4.03,1330,29,"$14,495",14495,44249,31162,"Biology|Psychology|Economics|Computer Science|Managerial Economics",2023-11-30,,public,28,https://www.ucdavis.edu
+Boston University,"Boston, MA",0.14,3.9,1480,33,"$62,360",62360,62360,18515,"Business|Communication|Engineering|Biology|Computer Science",2024-01-04,2023-11-01,private,43,https://www.bu.edu
+Boston College,"Chestnut Hill, MA",0.16,4.05,1470,33,"$62,950",62950,62950,9484,"Finance|Economics|Biology|Computer Science|Psychology",2024-01-02,2023-11-01,private,36,https://www.bc.edu
+New York University,"New York, NY",0.12,3.8,1520,33,"$58,168",58168,58168,28772,"Business|Liberal Studies|Film|Economics|Computer Science",2024-01-05,2023-11-01,private,35,https://www.nyu.edu
+University of Southern California,"Los Angeles, CA",0.12,3.9,1500,33,"$63,468",63468,63468,20790,"Business|Film|Engineering|Biology|Computer Science",2024-01-15,2023-11-01,private,28,https://www.usc.edu
+Northeastern University,"Boston, MA",0.07,4.0,1510,34,"$59,100",59100,59100,16177,"Business|Engineering|Computer Science|Health Sciences|Biology",2024-01-01,2023-11-01,private,53,https://www.northeastern.edu
+University of Texas at Austin,"Austin, TX",0.31,3.85,1380,30,"$11,448",11448,40996,40916,"Business|Engineering|Computer Science|Biology|Communications",2024-02-01,2023-11-01,public,32,https://www.utexas.edu
+University of Wisconsin Madison,"Madison, WI",0.49,3.9,1420,30,"$10,796",10796,39427,35474,"Biology|Economics|Computer Science|Psychology|Engineering",2024-02-01,2023-11-01,public,35,https://www.wisc.edu
+University of Illinois Urbana-Champaign,"Champaign, IL",0.45,3.8,1420,31,"$15,094",15094,33678,33683,"Engineering|Computer Science|Business|Biology|Psychology",2024-01-05,2023-11-01,public,35,https://www.illinois.edu
+Purdue University,"West Lafayette, IN",0.53,3.75,1360,30,"$9,992",9992,28794,37101,"Engineering|Computer Science|Business|Biology|Agriculture",2024-01-15,,public,43,https://www.purdue.edu
+Ohio State University,"Columbus, OH",0.53,3.8,1350,29,"$11,936",11936,35019,46984,"Business|Engineering|Biology|Psychology|Communication",2024-02-01,2023-11-01,public,43,https://www.osu.edu
+Penn State University,"University Park, PA",0.54,3.7,1310,28,"$18,898",18898,38126,40108,"Engineering|Business|Biology|Communications|Psychology",2024-02-01,,public,60,https://www.psu.edu
+University of Washington,"Seattle, WA",0.48,3.85,1420,31,"$12,076",12076,39906,36872,"Computer Science|Biology|Business|Psychology|Engineering",2024-01-15,,public,40,https://www.washington.edu
+University of Florida,"Gainesville, FL",0.23,4.2,1420,31,"$6,381",6381,28659,35491,"Biology|Psychology|Engineering|Business|Computer Science",2024-01-15,,public,28,https://www.ufl.edu
+University of Maryland,"College Park, MD",0.44,4.1,1430,32,"$11,505",11505,38636,30875,"Computer Science|Biology|Engineering|Business|Economics",2024-01-20,2023-11-01,public,46,https://www.umd.edu
+Virginia Tech,"Blacksburg, VA",0.57,4.0,1330,29,"$14,096",14096,34130,30434,"Engineering|Business|Computer Science|Biology|Agriculture",2024-01-15,2023-11-01,public,62,https://www.vt.edu
+Texas A&M University,"College Station, TX",0.63,3.7,1280,28,"$12,413",12413,39394,54902,"Engineering|Business|Agriculture|Biology|Computer Science",2024-02-01,,public,47,https://www.tamu.edu
+Cornell University,"Ithaca, NY",0.07,4.1,1530,34,"$63,200",63200,63200,15182,"Engineering|Computer Science|Biology|Hotel Administration|Economics",2024-01-02,2023-11-01,private,12,https://www.cornell.edu
+Brown University,"Providence, RI",0.05,4.08,1520,34,"$62,680",62680,62680,7160,"Computer Science|Economics|Biology|Engineering|International Relations",2024-01-03,2023-11-01,private,9,https://www.brown.edu
+Vanderbilt University,"Nashville, TN",0.06,3.9,1520,34,"$60,348",60348,60348,7057,"Economics|Medicine|Engineering|Computer Science|Political Science",2024-01-01,2023-11-01,private,18,https://www.vanderbilt.edu
+Rice University,"Houston, TX",0.08,4.0,1530,35,"$54,960",54960,54960,4247,"Engineering|Computer Science|Biology|Economics|Architecture",2024-01-04,2023-11-01,private,17,https://www.rice.edu
+Emory University,"Atlanta, GA",0.11,3.9,1490,33,"$57,948",57948,57948,7086,"Business|Biology|Economics|Psychology|Nursing",2024-01-01,2023-11-01,private,24,https://www.emory.edu
+University of Notre Dame,"Notre Dame, IN",0.13,4.06,1500,34,"$60,301",60301,60301,8973,"Finance|Political Science|Economics|Computer Science|Biology",2024-01-01,2023-11-01,private,18,https://www.nd.edu
+Washington University in St. Louis,"St. Louis, MO",0.11,4.05,1540,34,"$59,420",59420,59420,8003,"Business|Engineering|Biology|Computer Science|Economics",2024-01-03,2023-11-01,private,24,https://www.wustl.edu
+Georgetown University,"Washington, DC",0.12,4.0,1480,33,"$62,052",62052,62052,7598,"International Affairs|Government|Business|Biology|Economics",2024-01-10,2023-11-01,private,22,https://www.georgetown.edu
+University of Rochester,"Rochester, NY",0.39,3.85,1450,32,"$60,550",60550,60550,6546,"Engineering|Biology|Economics|Political Science|Computer Science",2024-01-05,2023-11-01,private,47,https://www.rochester.edu
+Tufts University,"Medford, MA",0.10,4.0,1500,33,"$63,000",63000,63000,6676,"International Relations|Biology|Computer Science|Economics|Engineering",2024-01-03,2023-11-01,private,40,https://www.tufts.edu
+
+
+
+
+
